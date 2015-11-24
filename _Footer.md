@@ -1,0 +1,1 @@
+![Table Tennis Table](http://www.koxton.com/Uploads/mm_bigger/921-Koxton-TT-Table-Competition.jpg)
